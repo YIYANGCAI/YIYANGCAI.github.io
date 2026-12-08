@@ -9,6 +9,23 @@ main:
     image: assets/gif/homie.gif
     notes:
 
+  - title: "Foundation Cures Personalization: Improving Personalized Models' Prompt Consistency via Hidden Foundation Knowledge"
+    authors: <strong>Yiyang Cai</strong>, Zhengkai Jiang, Yulong Liu, Chunyang Jiang, Wei Xue, Yike Guo, Wenhan Luo
+    conference_short: NeurIPS 2025
+    conference: The 39th Annual Conference on Neural Information Processing Systems
+    pdf: https://arxiv.org/pdf/2411.15277
+    code: https://github.com/YIYANGCAI/FreeCure
+    page: https://yiyangcai.github.io/freecure-aigc.github.io/
+    bibtex: https://github.com/YIYANGCAI/YIYANGCAI.github.io/blob/main/_data/freecure.txt
+    image: assets/gif/freecure_neurips25.gif
+    notes:
+  
+  - title: "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation"
+    authors: <strong>Yiyang Cai *</strong>, Nan Chen *, Rongchang Xie, Dengsheng Chen, Junwen Pan, Chunyang Jiang, Xinyu Liu, Zihao Wang, Chang Liu, Wenhan Luo, Yike Guo
+    conference_short: Priprint
+    conference: Technical Report
+    image: assets/img/sr2v.png
+    notes:
 
   - title: "DomainShuttle: Freeform Open Domain Subject-driven Text-to-video Generation"
     authors: Nan Chen *, <strong>Yiyang Cai *</strong>, Rongchang Xie, Junwen Pan, Cheng Chen, Weinan Jia, Zhuowei Chen, Wen Zhou, Zhenbang Sun, Wenhan Luo
@@ -32,17 +49,6 @@ main:
     conference: The 14th International Conference on Learning Representations
     pdf: https://arxiv.org/pdf/2509.23067
     image: ./assets/img/papers/svsi.png
-
-  - title: "Foundation Cures Personalization: Improving Personalized Models' Prompt Consistency via Hidden Foundation Knowledge"
-    authors: <strong>Yiyang Cai</strong>, Zhengkai Jiang, Yulong Liu, Chunyang Jiang, Wei Xue, Yike Guo, Wenhan Luo
-    conference_short: NeurIPS 2025
-    conference: The 39th Annual Conference on Neural Information Processing Systems
-    pdf: https://arxiv.org/pdf/2411.15277
-    code: https://github.com/YIYANGCAI/FreeCure
-    page: https://yiyangcai.github.io/freecure-aigc.github.io/
-    bibtex: https://github.com/YIYANGCAI/YIYANGCAI.github.io/blob/main/_data/freecure.txt
-    image: assets/gif/freecure_neurips25.gif
-    notes:
 
   - title: "Graceful Forgetting in Generative Language Models"
     authors: Chunyang Jiang, Chi-Min Chan, <strong>Yiyang Cai</strong>, Yulong Liu, Wei Xue, Yike Guo
