@@ -1,4 +1,11 @@
 main:
+  - title: "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation"
+    authors: <strong>Yiyang Cai *</strong>, Nan Chen *, Rongchang Xie, Dengsheng Chen, Junwen Pan, Chunyang Jiang, Xinyu Liu, Zihao Wang, Chang Liu, Wenhan Luo, Yike Guo
+    conference_short: ICLR 2027
+    conference: The Fifteenth International Conference on Learning Representations
+    image: assets/img/sr2v.png
+    page: https://sr2v-demo.github.io/
+    
   - title: "HOMIE: Human-object Centric Video Personalization via Multimodal Intelligent Enhancement"
     authors: <strong>Yiyang Cai *</strong>, Nan Chen *, Rongchang Xie, Junwen Pan, Chunyang Jiang, Cheng Chen, Wen Zhou, Zhenbang Sun, Wei Xue, Wenhan Luo, Yike Guo
     conference_short: NeurIPS 2026
@@ -7,7 +14,6 @@ main:
     code: https://github.com/YIYANGCAI/HOMIE
     page: https://yiyangcai.github.io/homie-page.github.io/
     image: assets/gif/homie.gif
-    notes:
 
   - title: "Foundation Cures Personalization: Improving Personalized Models' Prompt Consistency via Hidden Foundation Knowledge"
     authors: <strong>Yiyang Cai</strong>, Zhengkai Jiang, Yulong Liu, Chunyang Jiang, Wei Xue, Yike Guo, Wenhan Luo
@@ -19,18 +25,11 @@ main:
     bibtex: https://github.com/YIYANGCAI/YIYANGCAI.github.io/blob/main/_data/freecure.txt
     image: assets/gif/freecure_neurips25.gif
     notes:
-  
-  - title: "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation"
-    authors: <strong>Yiyang Cai *</strong>, Nan Chen *, Rongchang Xie, Dengsheng Chen, Junwen Pan, Chunyang Jiang, Xinyu Liu, Zihao Wang, Chang Liu, Wenhan Luo, Yike Guo
-    conference_short: Priprint
-    conference: Technical Report
-    image: assets/img/sr2v.png
-    notes:
 
   - title: "DomainShuttle: Freeform Open Domain Subject-driven Text-to-video Generation"
     authors: Nan Chen *, <strong>Yiyang Cai *</strong>, Rongchang Xie, Junwen Pan, Cheng Chen, Weinan Jia, Zhuowei Chen, Wen Zhou, Zhenbang Sun, Wenhan Luo
-    conference_short: Preprint
-    conference: Technical Report
+    conference_short: ICLR 2027
+    conference: The Fifteenth International Conference on Learning Representations
     pdf: https://arxiv.org/abs/2606.26058
     code: https://github.com/HKUST-C4G/DomainShuttle
     page: https://cn-makers.github.io/DomainShuttle/
