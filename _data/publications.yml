@@ -3,7 +3,7 @@ main:
     authors: <strong>Yiyang Cai *</strong>, Nan Chen *, Rongchang Xie, Dengsheng Chen, Junwen Pan, Chunyang Jiang, Xinyu Liu, Zihao Wang, Chang Liu, Wenhan Luo, Yike Guo
     conference_short: ICLR 2027
     conference: The Fifteenth International Conference on Learning Representations
-    image: assets/img/sr2v.png
+    image: assets/gif/sr2v_iclr2027.gif
     page: https://sr2v-demo.github.io/
     
   - title: "HOMIE: Human-object Centric Video Personalization via Multimodal Intelligent Enhancement"
@@ -13,7 +13,7 @@ main:
     pdf: https://arxiv.org/abs/2607.18217
     code: https://github.com/YIYANGCAI/HOMIE
     page: https://yiyangcai.github.io/homie-page.github.io/
-    image: assets/gif/homie.gif
+    image: assets/gif/homie_neurips2026.gif
 
   - title: "Foundation Cures Personalization: Improving Personalized Models' Prompt Consistency via Hidden Foundation Knowledge"
     authors: <strong>Yiyang Cai</strong>, Zhengkai Jiang, Yulong Liu, Chunyang Jiang, Wei Xue, Yike Guo, Wenhan Luo
@@ -24,7 +24,6 @@ main:
     page: https://yiyangcai.github.io/freecure-aigc.github.io/
     bibtex: https://github.com/YIYANGCAI/YIYANGCAI.github.io/blob/main/_data/freecure.txt
     image: assets/gif/freecure_neurips25.gif
-    notes:
 
   - title: "DomainShuttle: Freeform Open Domain Subject-driven Text-to-video Generation"
     authors: Nan Chen *, <strong>Yiyang Cai *</strong>, Rongchang Xie, Junwen Pan, Cheng Chen, Weinan Jia, Zhuowei Chen, Wen Zhou, Zhenbang Sun, Wenhan Luo
@@ -33,8 +32,32 @@ main:
     pdf: https://arxiv.org/abs/2606.26058
     code: https://github.com/HKUST-C4G/DomainShuttle
     page: https://cn-makers.github.io/DomainShuttle/
-    image: assets/gif/domainshuttle.gif
+    image: assets/gif/domainshuttle_iclr2027.gif
+
+  - title: "Few-shot Font Generation by Learning Fine-grained Local Styles"
+    authors: Licheng Tang*, <strong>Yiyang Cai*</strong>, Jiaming Liu, Zhibin Hong, Mingming Gong, Minhu Fan, Junyu Han, et al. ('*' means equal contribution)
+    conference_short: CVPR 2022
+    conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2022.
+    pdf: https://arxiv.org/abs/2205.09965
+    code: https://github.com/tlc121/FsFont
+    # notes: Findings
+    image: ./assets/img/papers/fsfont.png
+
+  - title: "ReBind: Multi-Reference Video Editing via Structured Instructions with Explicit Reference Relationships"
+    authors: Xinyu Liu, Shihao Li, Weihong Lin, Xinlong Chen, Yang Shi, Yujin Han, <strong>Yiyang Cai</strong>, Yanghao Wang, Ruibin Yuan, Yuanxing Zhang, Pengfei Wan, Wenhan Luo, Yike Guo
+    conference_short: ICLR 2027
+    conference: The Fifteenth International Conference on Learning Representations
+    pdf: https://arxiv.org/pdf/2607.14681
+    page: https://rebind-mrv2v.github.io/
+    image: assets/gif/rebind_iclr2027.gif
   
+  - title: "Failure-informed image self-augmentation for multimodal large language model"
+    authors: Chunyang Jiang, Pingping Zhang, Yuzhi Zhao, Wenao Ma, Zhijian Hou, Mengyang Wu, <strong>Yiyang Cai</strong>, Senkang Hu, Sitong Cheng, Chi-Min Chan, Wei Xue, Yike Guo
+    conference_short: Preprint
+    conference: Technical Report
+    pdf: https://arxiv.org/pdf/2608.03733
+    image: assets/img/fisa.png
+
   - title: "Modeling the Brain's Grammar: ROI-Guided fMRI Pretraining for Transferable and Interpretable Vision Decoding"
     authors: Yulong Liu, Hua Xu, <strong>Yiyang Cai</strong>, Chunyang Jiang, Sirui Han, Yike Guo
     conference_short: CVPR 2026
@@ -91,12 +114,3 @@ main:
     # bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
     # notes: Findings
     image: ./assets/img/papers/teq.png
-
-  - title: "Few-shot Font Generation by Learning Fine-grained Local Styles"
-    authors: Licheng Tang*, <strong>Yiyang Cai*</strong>, Jiaming Liu, Zhibin Hong, Mingming Gong, Minhu Fan, Junyu Han, et al. ('*' means equal contribution)
-    conference_short: CVPR 2022
-    conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2022.
-    pdf: https://arxiv.org/abs/2205.09965
-    code: https://github.com/tlc121/FsFont
-    # notes: Findings
-    image: ./assets/img/papers/fsfont.png

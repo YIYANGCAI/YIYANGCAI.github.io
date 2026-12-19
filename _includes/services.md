@@ -10,4 +10,4 @@
 
 <h4 style="margin:0 10px 0;">Conference/Journal Reviewer</h4>
 <ul style="margin:0 0 5px;">
-<a><autocolor>CVPR 2026, ECCV 2026, NeurIPS 2026 (top reviewer), AAAI 2027, ICLR 2027</autocolor></a>
+<a><autocolor>CVPR 2026, ECCV 2026, NeurIPS 2026 (top reviewer), AAAI 2027, ICLR 2027, ICML 2027, CVPR 2027, COLING 2027</autocolor></a>
