@@ -7,7 +7,7 @@ main:
     page: https://sr2v-demo.github.io/
     
   - title: "HOMIE: Human-object Centric Video Personalization via Multimodal Intelligent Enhancement"
-    authors: <strong>Yiyang Cai *</strong>, Nan Chen *, Rongchang Xie, Junwen Pan, Chunyang Jiang, Cheng Chen, Wen Zhou, Zhenbang Sun, Wei Xue, Wenhan Luo, Yike Guo
+    authors: <strong>Yiyang Cai *</strong>, Nan Chen *, Rongchang Xie, Junwen Pan, Chunyang Jiang, Cheng Chen, Chang Liu, Zhenbang Sun, Wei Xue, Wenhan Luo, Yike Guo
     conference_short: NeurIPS 2026
     conference: The 40th Annual Conference on Neural Information Processing Systems
     pdf: https://arxiv.org/abs/2607.18217
@@ -23,7 +23,7 @@ main:
     code: https://github.com/YIYANGCAI/FreeCure
     page: https://yiyangcai.github.io/freecure-aigc.github.io/
     bibtex: https://github.com/YIYANGCAI/YIYANGCAI.github.io/blob/main/_data/freecure.txt
-    image: assets/gif/freecure_neurips25.gif
+    image: assets/gif/freecure_neurips2025.gif
 
   - title: "DomainShuttle: Freeform Open Domain Subject-driven Text-to-video Generation"
     authors: Nan Chen *, <strong>Yiyang Cai *</strong>, Rongchang Xie, Junwen Pan, Cheng Chen, Weinan Jia, Zhuowei Chen, Wen Zhou, Zhenbang Sun, Wenhan Luo
